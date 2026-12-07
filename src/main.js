@@ -1,6 +1,8 @@
 import "./index.css";
 import { localApi } from "./local-api.js";
 
+console.log("SmartPod iniciado correctamente");
+
 const root = document.querySelector("#root");
 const toastRoot = document.querySelector("#toast-root");
 
