@@ -1,0 +1,10 @@
+{
+  "description": "Gestiona macetas inteligentes con monitoreo de humedad en tiempo real, riego manual y automático, y controles de conexión, agua y batería.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
